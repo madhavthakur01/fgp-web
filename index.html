@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feroze Gandhi Polytechnic | Raebareli</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="/CSS/syle.css">
+  <link rel="shortcut icon" href="/IMG/fav.png" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- loading -->
+   <div id="preloader">
+    <div class="loader-wrapper">
+        <div class="svg-container">
+            <svg viewBox="0 0 100 100">
+                <circle class="base-circle" cx="50" cy="50" r="45"></circle>
+                <circle class="drawing-circle" cx="50" cy="50" r="45"></circle>
+            </svg>
+            <div class="logo-initial">FGP</div>
+        </div>
+        
+        <div class="loading-content">
+            <h2 class="loader-title">FEROZE GANDHI <span class="gold">POLYTECHNIC</span></h2>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p class="loader-status">Initializing Technical Excellence...</p>
+        </div>
+    </div>
+</div>
+
+  <!--top nav sections -->
+  <div class="py-2 topnav text-white">
+    <div class="container">
+      <div
+        class="d-flex flex-column flex-lg-row topnav  justify-content-between align-items-center text-center text-lg-start">
+
+        <div class="small mb-2 mb-lg-0">
+          <span class="me-lg-3 d-block d-sm-inline-block">
+            <i class="fas fa-envelope me-1 gold"></i>
+            <a href="mailto:info@fgpolytechnic.edu.in" class="text-white">info@fgpolytechnic.edu.in</a>
+          </span>
+          <span class="d-block d-sm-inline-block mt-1 mt-sm-0">
+            <i class="fas fa-phone me-1 gold"></i> +91 0535-2702633
+          </span>
+        </div>
+
+        <div class="small">
+          <a href="#" class="text-white text-decoration-none sub-btn me-2 px-3 py-1">Student Login</a>
+          <a href="#" class="text-white text-decoration-none sub-btn px-3 py-1">Faculty Portal</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <!-- header sections -->
+  <header class="bg-white py-3">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-2 text-center text-md-start mb-3 mb-md-0">
+          <img src="/IMG/logo.png" alt="College Logo" class="img-fluid" style="max-height: 100px;">
+        </div>
+
+        <div class="col-12 col-md-7 text-center text-md-start my-3 my-md-0">
+          <h1 class="h4 fw-bold mb-1" style="color: #1e3a8a; font-family: var(--font-heading);">
+            Feroze Gandhi Polytechnic, Raebareli
+          </h1>
+          <h2 class="h5 mb-2" style="font-family: 'Hind', sans-serif;">
+            फ़िरोज़ गांधी पॉलिटेक्निक, रायबरेली
+          </h2>
+          <p class="small mb-0 text-muted fw-bold">
+            AICTE Approved & Affiliated to Board of Technical Education, U.P.
+          </p>
+        </div>
+
+        <div class="col-md-3 d-none d-md-flex justify-content-end align-items-center gap-3">
+          <img src="/IMG/bte.png" alt="BTE Logo" class="img-fluid" style="max-height: 80px;">
+          <img src="/IMG/india.png" alt="Make In India" class="img-fluid" style="max-height: 50px;">
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- navbar sections -->
+  <nav class="navbar navbar-expand-lg sticky-top navbar-dark p-0" style="background-color: #1e3a8a;">
+    <div class="container">
+      <button class="navbar-toggler ms-auto my-2 border-0 shadow-none" type="button" data-bs-toggle="collapse"
+        data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav w-100 justify-content-between text-uppercase small fw-bold">
+          <li class="nav-item border-end-custom"><a class="nav-link px-3 py-3 active" href="#">Home</a></li>
+
+          <li class="nav-item dropdown border-end-custom">
+            <a class="nav-link px-3 py-3 dropdown-toggle" href="#" data-bs-toggle="dropdown">About FGP</a>
+            <ul class="dropdown-menu border-0 shadow-sm m-0">
+              <li><a class="dropdown-item" href="our_history.html">Our History</a></li>
+              <li><a class="dropdown-item" href="mission.html">Vision & Mission</a></li>
+              <li><a class="dropdown-item" href="principal.html">Principal's Message</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown border-end-custom">
+            <a class="nav-link px-3 py-3 dropdown-toggle" href="#" data-bs-toggle="dropdown">Academics</a>
+            <ul class="dropdown-menu border-0 shadow-sm m-0">
+              <li><a class="dropdown-item" href="#">Academic Calendar</a></li>
+              <li><a class="dropdown-item" href="#">Syllabus</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown border-end-custom">
+            <a class="nav-link px-3 py-3 dropdown-toggle" href="#" data-bs-toggle="dropdown">Departments</a>
+            <ul class="dropdown-menu border-0 shadow-sm m-0">
+              <li><a class="dropdown-item" href="#">Computer Science</a></li>
+              <li><a class="dropdown-item" href="#">Mechanical Engg.</a></li>
+              <li><a class="dropdown-item" href="#">Electrical Engg.</a></li>
+              <li><a class="dropdown-item" href="#">Information Tech.</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item border-end-custom"><a class="nav-link px-3 py-3" href="#">Placement Cell</a></li>
+          <li class="nav-item border-end-custom"><a class="nav-link px-3 py-3" href="#">Faculty</a></li>
+          <li class="nav-item border-end-custom"><a class="nav-link px-3 py-3" href="#">IQAC</a></li>
+          <li class="nav-item"><a class="nav-link px-3 py-3" href="#">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- hero section -->
+  <section class="hero-section position-relative">
+    <div class="swiper heroSwiper">
+      <div class="swiper-wrapper">
+
+        <div class="swiper-slide hero-slide"
+          style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/IMG/fgp.png') center/cover;">
+          <div class="container h-100">
+            <div class="row h-100 align-items-center">
+              <div class="col-lg-8 slide-content text-white">
+                <span class="badge bg-warning text-dark mb-3 px-3 py-2 rounded-pill fw-bold shadow-sm"
+                  data-aos="fade-down">ESTD. 1975</span>
+                <h1 class="hero-title fw-bold mb-3 text-light" data-aos="fade-up" data-aos-delay="200">
+                  Building a <span class="text-warning">Brighter</span> <br>Future at <span id="typed-element"></span>
+                </h1>
+                <p class="lead mb-4 opacity-90" data-aos="fade-up" data-aos-delay="400" style="max-width: 600px;">
+                  A premier technical institution dedicated to academic excellence, innovation, and holistic development
+                  in Raebareli.
+                </p>
+                <div class="d-flex gap-3 flex-wrap" data-aos="fade-up" data-aos-delay="600">
+                  <a href="#about" class="btn bg-gold btn-lg px-4 rounded-pill shadow">Explore FGP</a>
+                  <a href="#courses" class="btn btn-outline-light btn-lg px-4 rounded-pill">Our Programs</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide hero-slide"
+          style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/IMG/play.png') center/cover;">
+          <div class="container h-100">
+            <div class="row h-100 align-items-center">
+              <div class="col-lg-8 slide-content text-white">
+                <span class="badge mb-3 px-3 py-2 rounded-pill fw-bold shadow-sm"
+                  style="background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(5px); border: 1px solid rgba(255,255,255,0.3);">SPORTS
+                  & WELLNESS</span>
+                <h1 class="hero-title fw-bold mb-3 text-light">Holistic <span class="text-info">Development</span></h1>
+                <p class="lead mb-4 opacity-90" style="max-width: 600px;">Beyond academics, we nurture talent through
+                  state-of-the-art sports facilities and a vibrant playground.</p>
+                <div class="d-flex gap-3">
+                  <a href="#facilities" class="btn btn-info text-white btn-lg px-4 rounded-pill shadow">Campus
+                    Facilities</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="swiper-button-next d-none d-md-flex"></div>
+      <div class="swiper-button-prev d-none d-md-flex"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <div class="news-ticker py-2 shadow-sm border-bottom bg-white">
+      <div class="container d-flex align-items-center">
+        <div class="ticker-label bg-gold text-white px-3 py-1 rounded-start fw-bold small">LATEST</div>
+        <marquee behavior="scroll" direction="left" onmouseover="this.stop();" onmouseout="this.start();"
+          class="fw-medium text-dark flex-grow-1 py-1">
+          <span class="mx-4"><i class="fas fa-bullhorn gold me-2"></i> Admissions for Session 2026-27 are now
+            OPEN!</span>
+          <span class="mx-4"><i class="fas fa-calendar-alt gold me-2"></i> Semester Examination schedules
+            updated.</span>
+        </marquee>
+      </div>
+    </div>
+  </section>
+
+  <!-- about section -->
+  <section class="py-5 bg-texture" id="about">
+    <div class="container py-lg-5">
+
+      <div class="section-title-block text-center mb-5 pb-3" data-aos="fade-up">
+        <div class="position-relative d-inline-block">
+          <span class="back-text">OUR STORY</span>
+          <h2 class="display-5 fw-bold text-primary-blue position-relative z-1 mb-0">
+            About <span class="gold">the College</span>
+          </h2>
+        </div>
+        <div class="heading-line mx-auto mt-2">
+          <span class="line-left"></span>
+          <span class="line-dot"></span>
+          <span class="line-right"></span>
+        </div>
+      </div>
+
+      <div class="row g-5 align-items-center">
+
+        <div class="col-lg-5 order-2 order-lg-1" data-aos="fade-right">
+          <div class="principal-card p-4 rounded-4 shadow-lg border-top border-4 border-primary-blue bg-white">
+            <div class="text-center mb-0">
+              <div class="img-frame mx-auto mb-2"> <img src="/IMG/principal.png" alt="Principal"
+                  class="img-fluid d-block mx-auto">
+              </div>
+              <h4 class="fw-bold mb-0 heading">Mr. Vinod Kumar</h4>
+              <p class="text-primary-blue fw-bold small mb-2">Principal, FGP Raebareli</p>
+            </div>
+            <div class="message-content text-center">
+              <i class="fas fa-quote-left fs-2 opacity-25 mt-2 mb-1 text-primary-blue d-block"></i>
+              <p class="fst-italic text-muted px-md-3 mb-0">
+                "Our mission is to continue the legacy of excellence started in 1975, providing students with the
+                industry exposure they need to succeed."
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7 order-1 order-lg-2" data-aos="fade-left">
+          <div class="ps-lg-4 text-center text-lg-start">
+            <h2 class="h3 fw-bold mb-3">A Legacy of <span class="text-primary-blue">Technical Empowerment</span></h2>
+
+            <p class="lead text-dark mb-3">
+              Inspired by the success of the 1974 Development Exhibition in Raebareli, Feroze Gandhi Polytechnic was
+              established to strengthen technical education in the region.
+            </p>
+
+            <p class="text-muted mb-3">
+              Under the leadership of **Shri Yashpal Kapoor**, the Raebareli Polytechnic Association was formed, leading
+              to the institute's official establishment on **August 28, 1975**. The first academic session commenced
+              shortly after on September 29, 1975, under founding Principal **Shri Jamil Ahmed**.
+            </p>
+
+            <p class="text-muted mb-4">
+              Today, we remain committed to developing skilled manpower through quality education, rigorous industry
+              exposure, and dedicated student placements.
+            </p>
+
+            <div class="row g-3 justify-content-center justify-content-lg-start">
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center bg-light p-3 rounded-3 border-start border-4 border-gold">
+                  <i class="fas fa-history text-primary-blue me-3 fs-3"></i>
+                  <div class="text-start">
+                    <h6 class="mb-0 fw-bold">Founded</h6>
+                    <small>28.08.1975</small>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex align-items-center bg-light p-3 rounded-3 border-start border-4 border-gold">
+                  <i class="fas fa-user-tie text-primary-blue me-3 fs-3"></i>
+                  <div class="text-start">
+                    <h6 class="mb-0 fw-bold">Founding Principal</h6>
+                    <small>Shri Jamil Ahmed</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <a href="#" class="btn btn-primary-blue-fill px-5 py-3 rounded-pill text-white fw-bold shadow">Explore
+                More History</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- our mentor section -->
+  <section class="py-5 bg-texture" id="mentors">
+    <div class="container py-lg-5">
+
+      <div class="section-title-block text-center mb-5 pb-3" data-aos="fade-up">
+        <div class="position-relative d-inline-block">
+          <span class="back-text">GOVERNANCE</span>
+          <h2 class="display-5 fw-bold text-primary-blue position-relative z-1 mb-0">
+            Our <span class="gold">Mentors</span>
+          </h2>
+        </div>
+        <div class="heading-line mx-auto mt-2">
+          <span class="line-left"></span>
+          <span class="line-dot"></span>
+          <span class="line-right"></span>
+        </div>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in">
+          <div
+            class="mentor-card bg-white shadow-sm rounded-4 overflow-hidden border-bottom border-4 border-primary-blue h-100">
+            <div class="mentor-img-wrapper">
+              <img src="/IMG/smt.png" alt="Smt. Anandiben Patel" class="img-fluid">
+            </div>
+            <div class="p-4 text-center">
+              <h6 class="fw-bold mb-1 heading">Smt. Anandiben Patel</h6>
+              <p class="text-primary-blue fw-semibold small mb-0">Hon'ble Chancellor & Governor of UP</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+          <div
+            class="mentor-card bg-white shadow-sm rounded-4 overflow-hidden border-bottom border-4 border-gold h-100">
+            <div class="mentor-img-wrapper">
+              <img src="/IMG/cm.png" alt="Shri Yogi Adityanath" class="img-fluid">
+            </div>
+            <div class="p-4 text-center">
+              <h6 class="fw-bold mb-1 heading">Shri Yogi Adityanath</h6>
+              <p class="text-primary-blue fw-semibold small mb-0">Hon'ble CM of Uttar Pradesh</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+          <div
+            class="mentor-card bg-white shadow-sm rounded-4 overflow-hidden border-bottom border-4 border-primary-blue h-100">
+            <div class="mentor-img-wrapper">
+              <img src="/IMG/iasdk.png" alt="Shri M. Devraj" class="img-fluid">
+            </div>
+            <div class="p-4 text-center">
+              <h6 class="fw-bold mb-1 heading">Shri M. Devraj (I.A.S)</h6>
+              <p class="text-primary-blue fw-semibold small mb-0">Principal Secretary, Tech. Education</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+          <div
+            class="mentor-card bg-white shadow-sm rounded-4 overflow-hidden border-bottom border-4 border-gold h-100">
+            <div class="mentor-img-wrapper">
+              <img src="/IMG/avni.png" alt="Annavi Dinesh Kumar" class="img-fluid">
+            </div>
+            <div class="p-4 text-center">
+              <h6 class="fw-bold mb-1 heading">Annavi Dinesh Kumar (I.A.S)</h6>
+              <p class="text-primary-blue fw-semibold small mb-0">Director, Tech. Education, UP</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- principal massage -->
+  <section class="py-5 bg-texture" id="principal-message">
+    <div class="container py-lg-5">
+      <div class="row g-5 align-items-center">
+
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="principal-image-wrapper position-relative">
+            <div class="image-border-decoration"></div>
+            <img src="/IMG/principal.png" alt="Principal Md. Abbas Khan"
+              class="img-fluid rounded-4 shadow-lg main-principal-img">
+            <div class="experience-badge bg-gold text-dark p-3 rounded-3 shadow-sm">
+              <span class="d-block fw-bold h4 mb-0">25+</span>
+              <span class="small fw-bold">Years Experience</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="ps-lg-4">
+            <span class="section-subtitle gold fw-bold text-uppercase" style="letter-spacing: 2px;">From the Desk of
+              Principal</span>
+            <h2 class="display-6 fw-bold mb-4 text-primary-blue">Leading with <span class="gold">Vision</span> &
+              Innovation</h2>
+
+            <div class="message-text">
+              <i class="fas fa-quote-left fa-3x text-primary-blue opacity-10 mb-3 d-block"></i>
+              <p class="lead fw-medium text-dark mb-4">
+                "As the principal of this esteemed institution affiliated with BTEUP, our vision is simple yet profound:
+                to equip you with comprehensive practical, formal, and technical knowledge."
+              </p>
+              <p class="text-muted mb-4">
+                Our aim is to create an environment where learning extends beyond textbooks, where classroom concepts
+                are seamlessly integrated with real-world applications. We're committed to providing you with the tools,
+                guidance, and resources necessary to excel in your chosen fields.
+              </p>
+              <p class="text-muted mb-4">
+                Together, let's embark on a journey of discovery, innovation, and skill-building that will shape your
+                futures. Here’s to a transformative educational experience at Feroze Gandhi Polytechnic!
+              </p>
+            </div>
+
+            <div class="principal-signature mt-4 pt-4 border-top">
+              <h5 class="fw-bold mb-0 text-primary-blue">Mr. Vinod Kumar</h5>
+              <p class="small text-muted fw-bold">Principal, Feroze Gandhi Polytechnic, Raebareli</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- department -->
+  <section class="py-5 bg-texture" id="departments">
+    <div class="container py-lg-5">
+
+      <div class="section-title-block text-center mb-5 pb-3" data-aos="fade-up">
+        <div class="position-relative d-inline-block">
+          <span class="back-text">ACADEMICS</span>
+          <h2 class="display-5 fw-bold text-primary-blue position-relative z-1 mb-0">
+            Our <span class="gold">Departments</span>
+          </h2>
+        </div>
+        <div class="heading-line mx-auto mt-2">
+          <span class="line-left"></span>
+          <span class="line-dot"></span>
+          <span class="line-right"></span>
+        </div>
+      </div>
+
+      <div class="swiper deptSwiper pb-5" data-aos="fade-up">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide h-auto">
+            <div class="dept-card h-100 bg-white shadow-sm rounded-4 p-4 border-bottom border-4 border-primary-blue">
+              <div class="dept-icon-box mb-4 bg-light d-flex align-items-center justify-content-center rounded-circle">
+                <i class="fas fa-laptop-code fa-2x text-primary-blue"></i>
+              </div>
+              <h4 class="fw-bold mb-3 heading">Computer Science</h4>
+              <p class="text-muted small mb-4">Mastering software engineering, AI, and web technologies in a modern lab
+                environment.</p>
+              <ul class="list-unstyled small mb-4">
+                <li class="mb-2"><i class="fas fa-check-circle text-gold me-2"></i>Modern IT Labs</li>
+                <li class="mb-2"><i class="fas fa-check-circle text-gold me-2"></i>Python & Web Dev</li>
+              </ul>
+              <a href="#" class="btn btn-sm btn-outline-primary rounded-pill px-4">View Details</a>
+            </div>
+          </div>
+
+          <div class="swiper-slide h-auto">
+            <div class="dept-card h-100 bg-white shadow-sm rounded-4 p-4 border-bottom border-4 border-gold">
+              <div class="dept-icon-box mb-4 bg-light d-flex align-items-center justify-content-center rounded-circle">
+                <i class="fas fa-cogs fa-2x text-primary-blue"></i>
+              </div>
+              <h4 class="fw-bold mb-3 heading">Mechanical Engg.</h4>
+              <p class="text-muted small mb-4">Hands-on experience with CNC machines, thermodynamics, and industrial
+                design.</p>
+              <ul class="list-unstyled small mb-4">
+                <li class="mb-2"><i class="fas fa-check-circle text-gold me-2"></i>Advanced Workshop</li>
+                <li class="mb-2"><i class="fas fa-check-circle text-gold me-2"></i>AutoCAD Training</li>
+              </ul>
+              <a href="#" class="btn btn-sm btn-outline-primary rounded-pill px-4">View Details</a>
+            </div>
+          </div>
+
+          <div class="swiper-slide h-auto">
+            <div class="dept-card h-100 bg-white shadow-sm rounded-4 p-4 border-bottom border-4 border-primary-blue">
+              <div class="dept-icon-box mb-4 bg-light d-flex align-items-center justify-content-center rounded-circle">
+                <i class="fas fa-bolt fa-2x text-primary-blue"></i>
+              </div>
+              <h4 class="fw-bold mb-3 heading">Electrical Engg.</h4>
+              <p class="text-muted small mb-4">Power systems, renewable energy, and electrical machine maintenance
+                specialization.</p>
+              <ul class="list-unstyled small mb-4">
+                <li class="mb-2"><i class="fas fa-check-circle text-gold me-2"></i>Machine Lab</li>
+                <li class="mb-2"><i class="fas fa-check-circle text-gold me-2"></i>Solar Technology</li>
+              </ul>
+              <a href="#" class="btn btn-sm btn-outline-primary rounded-pill px-4">View Details</a>
+            </div>
+          </div>
+
+          <div class="swiper-slide h-auto">
+            <div class="dept-card h-100 bg-white shadow-sm rounded-4 p-4 border-bottom border-4 border-gold">
+              <div class="dept-icon-box mb-4 bg-light d-flex align-items-center justify-content-center rounded-circle">
+                <i class="fas fa-building fa-2x text-primary-blue"></i>
+              </div>
+              <h4 class="fw-bold mb-3 heading">Civil Engineering</h4>
+              <p class="text-muted small mb-4">Structural analysis, surveying, and construction management for modern
+                infrastructure.</p>
+              <ul class="list-unstyled small mb-4">
+                <li class="mb-2"><i class="fas fa-check-circle text-gold me-2"></i>Surveying Lab</li>
+                <li class="mb-2"><i class="fas fa-check-circle text-gold me-2"></i>Structural Design</li>
+              </ul>
+              <a href="#" class="btn btn-sm btn-outline-primary rounded-pill px-4">View Details</a>
+            </div>
+          </div>
+
+          <div class="swiper-slide h-auto">
+            <div class="dept-card h-100 bg-white shadow-sm rounded-4 p-4 border-bottom border-4 border-primary-blue">
+              <div class="dept-icon-box mb-4 bg-light d-flex align-items-center justify-content-center rounded-circle">
+                <i class="fas fa-microchip fa-2x text-primary-blue"></i>
+              </div>
+              <h4 class="fw-bold mb-3 heading">Electronics Engg.</h4>
+              <p class="text-muted small mb-4">Semiconductor devices, communication systems, and microprocessor
+                applications.</p>
+              <ul class="list-unstyled small mb-4">
+                <li class="mb-2"><i class="fas fa-check-circle text-gold me-2"></i>PCB Design</li>
+                <li class="mb-2"><i class="fas fa-check-circle text-gold me-2"></i>Embedded Systems</li>
+              </ul>
+              <a href="#" class="btn btn-sm btn-outline-primary rounded-pill px-4">View Details</a>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-pagination mt-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- facialties -->
+  <section class="py-5 bg-texture" id="facilities">
+    <div class="container py-lg-5">
+
+      <div class="section-title-block text-center mb-5 pb-3" data-aos="fade-up">
+        <div class="position-relative d-inline-block">
+          <span class="back-text">CAMPUS</span>
+          <h2 class="display-5 fw-bold text-primary-blue position-relative z-1 mb-0">
+            Our <span class="gold">Facilities</span>
+          </h2>
+        </div>
+        <div class="heading-line mx-auto mt-2">
+          <span class="line-left"></span>
+          <span class="line-dot"></span>
+          <span class="line-right"></span>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-6" data-aos="zoom-in">
+          <div class="facility-card tall-card position-relative overflow-hidden rounded-4 shadow">
+            <img src="/IMG/play.png" alt="Workshop" class="img-fluid w-100 h-100 object-fit-cover">
+            <div class="facility-overlay p-4 d-flex flex-column justify-content-end">
+              <span class="badge bg-gold text-dark mb-2 align-self-start">Technical Hub</span>
+              <h3 class="text-white fw-bold">Advanced Workshops</h3>
+              <p class="text-white-50 mb-0">Equipped with industry-standard machinery for hands-on engineering training.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="row g-4">
+            <div class="col-12" data-aos="fade-left">
+              <div class="facility-card wide-card position-relative overflow-hidden rounded-4 shadow">
+                <img src="/IMG/fgp.png" alt="IT Lab" class="img-fluid w-100 h-100 object-fit-cover">
+                <div class="facility-overlay p-4 d-flex flex-column justify-content-end">
+                  <h4 class="text-white fw-bold">Hi-Tech Computer Center</h4>
+                  <p class="text-white-50 small mb-0">Equipped with high-speed internet and latest software for CS & IT
+                    students.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+              <div
+                class="facility-card square-card bg-primary-blue p-4 rounded-4 shadow d-flex flex-column justify-content-center text-center">
+                <i class="fas fa-book-reader fa-3x text-gold mb-3"></i>
+                <h5 class="text-white fw-bold">Central Library</h5>
+                <p class="text-white-50 small mb-0">A vast collection of technical books and digital resources.</p>
+              </div>
+            </div>
+
+            <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="facility-card square-card position-relative overflow-hidden rounded-4 shadow">
+                <img src="/IMG/hostel.png" alt="Hostel" class="img-fluid w-100 h-100 object-fit-cover">
+                <div class="facility-overlay p-4 d-flex flex-column justify-content-end text-center">
+                  <h5 class="text-white fw-bold">Residential Life</h5>
+                  <p class="text-white-50 small mb-0">Safe and disciplined hostel facilities for students.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- gallary -->
+  <section class="py-5 bg-texture" id="gallery">
+    <div class="container py-lg-5">
+
+      <div class="section-title-block text-center mb-5 pb-3" data-aos="fade-up">
+        <div class="position-relative d-inline-block">
+          <span class="back-text">MEMORIES</span>
+          <h2 class="display-5 fw-bold text-primary-blue position-relative z-1 mb-0">
+            Campus <span class="gold">Gallery</span>
+          </h2>
+        </div>
+        <div class="heading-line mx-auto mt-2">
+          <span class="line-left"></span>
+          <span class="line-dot"></span>
+          <span class="line-right"></span>
+        </div>
+      </div>
+
+      <div class="row g-3" id="masonry-grid" data-aos="fade-up">
+        <div class="col-lg-4 col-md-6">
+          <div class="gallery-item mb-3">
+            <img src="/IMG/fgp.png" class="img-fluid rounded-4 shadow-sm" alt="Main Building">
+            <div class="gallery-caption">Administrative Block</div>
+          </div>
+          <div class="gallery-item mb-3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_O8Q24c9GP_ST_R13X5cAFjzAHk-WI0D7lQ&s"
+              class="img-fluid rounded-4 shadow-sm" alt="Workshop">
+            <div class="gallery-caption">Mechanical Workshop</div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="gallery-item mb-3">
+            <img src="/IMG/ncc.png" class="img-fluid rounded-4 shadow-sm" alt="Cultural Fest">
+            <div class="gallery-caption">NCC Parade</div>
+          </div>
+          <div class="gallery-item mb-3">
+            <img src="https://dgu.ac/images/labs/SAP_Lab_2024.jpg" class="img-fluid rounded-4 shadow-sm" alt="IT Lab">
+            <div class="gallery-caption">Computer Center</div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-12">
+          <div class="gallery-item mb-3">
+            <img src="https://www.merilibrary.com/images/my-library-3-1442034.jpg" class="img-fluid rounded-4 shadow-sm"
+              alt="Library">
+            <div class="gallery-caption">Central Library</div>
+          </div>
+          <div class="gallery-item mb-3">
+            <img src="/IMG/play.png" class="img-fluid rounded-4 shadow-sm" alt="Sports Ground">
+            <div class="gallery-caption">Athletics & Sports</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="#" class="btn btn-primary-blue-fill px-5 py-3 rounded-pill text-white fw-bold shadow">View All
+          Memories</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- placement -->
+   <section class="py-5 bg-white" id="placement">
+    <div class="container py-lg-5">
+        
+        <div class="section-title-block text-center mb-5 pb-3" data-aos="fade-up">
+            <div class="position-relative d-inline-block">
+                <span class="back-text">CAREERS</span>
+                <h2 class="display-5 fw-bold text-primary-blue position-relative z-1 mb-0">
+                    Placement <span class="gold">& Recruiters</span>
+                </h2>
+            </div>
+            <div class="heading-line mx-auto mt-2">
+                <span class="line-left"></span>
+                <span class="line-dot"></span>
+                <span class="line-right"></span>
+            </div>
+        </div>
+
+        <div class="row g-4 mb-5 text-center">
+            <div class="col-md-4" data-aos="zoom-in">
+                <div class="p-4 rounded-4 bg-light border-bottom border-4 border-primary-blue shadow-sm">
+                    <h2 class="fw-bold text-primary-blue mb-0">90%+</h2>
+                    <p class="text-muted fw-bold mb-0">Placement Rate</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                <div class="p-4 rounded-4 bg-light border-bottom border-4 border-gold shadow-sm">
+                    <h2 class="fw-bold text-primary-blue mb-0">50+</h2>
+                    <p class="text-muted fw-bold mb-0">Hiring Partners</p>
+                </div>
+            </div>
+            <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="p-4 rounded-4 bg-light border-bottom border-4 border-primary-blue shadow-sm">
+                    <h2 class="fw-bold text-primary-blue mb-0">4.5 LPA</h2>
+                    <p class="text-muted fw-bold mb-0">Highest Package</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="recruiter-slider-wrapper py-4" data-aos="fade-up">
+            <h5 class="text-center text-muted mb-4 fw-bold small">OUR TOP RECRUITERS</h5>
+            <div class="swiper recruiterSwiper">
+                <div class="swiper-wrapper align-items-center">
+                    <div class="swiper-slide"><img src="https://cdn.iconscout.com/icon/free/png-256/free-tata-icon-svg-download-png-2249155.png" class="img-fluid recruiter-logo" alt="Tata"></div>
+                    <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/L%26T.png" class="img-fluid recruiter-logo" alt="L&T"></div>
+                    <div class="swiper-slide"><img src="https://download.logo.wine/logo/HCL_Technologies/HCL_Technologies-Logo.wine.png" class="img-fluid recruiter-logo" alt="HCL"></div>
+                    <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Suzuki_logo_2025_%28vertical%29.svg/2560px-Suzuki_logo_2025_%28vertical%29.svg.png" class="img-fluid recruiter-logo" alt="Suzuki"></div>
+                    <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/en/0/0e/Reliance_Industries.svg" class="img-fluid recruiter-logo" alt="Reliance"></div>
+                    <div class="swiper-slide"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Infosys_logo.svg/1280px-Infosys_logo.svg.png" class="img-fluid recruiter-logo" alt="Infosys"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- footer section -->
+ <footer class="bg-primary-blue text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row g-4 mb-5">
+            
+            <div class="col-lg-4 col-md-6" data-aos="fade-up">
+                <div class="footer-brand mb-4">
+                    <h4 class="fw-bold heading text-uppercase mb-1">FGP Raebareli</h4>
+                    <div class="gold fw-bold small">Nurturing Excellence Since 1975</div>
+                </div>
+                <p class="text-white-50 small mb-4">
+                    Feroze Gandhi Polytechnic is a premier technical institution committed to high-quality diploma education and student empowerment through industrial exposure.
+                </p>
+                <div class="social-icons d-flex gap-3">
+                    <a href="#" class="footer-social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-link"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <h5 class="fw-bold mb-4 border-bottom border-warning border-2 d-inline-block pb-1">Quick Links</h5>
+                <ul class="list-unstyled footer-links small">
+                    <li class="mb-2"><a href="#">About Us</a></li>
+                    <li class="mb-2"><a href="#">Departments</a></li>
+                    <li class="mb-2"><a href="#">Admissions</a></li>
+                    <li class="mb-2"><a href="#">Placement Cell</a></li>
+                    <li class="mb-2"><a href="#">Examination</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <h5 class="fw-bold mb-4 border-bottom border-warning border-2 d-inline-block pb-1">Contact Us</h5>
+                <ul class="list-unstyled small">
+                    <li class="d-flex mb-3">
+                        <i class="fas fa-map-marker-alt gold me-3 mt-1"></i>
+                        <span>Feroze Gandhi Polytechnic, Vidya Nagar, Raebareli, UP - 229001</span>
+                    </li>
+                    <li class="d-flex mb-3">
+                        <i class="fas fa-phone-alt gold me-3 mt-1"></i>
+                        <span>+91 0535-2702633</span>
+                    </li>
+                    <li class="d-flex mb-3">
+                        <i class="fas fa-envelope gold me-3 mt-1"></i>
+                        <span>info@fgpolytechnic.edu.in</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <h5 class="fw-bold mb-4 border-bottom border-warning border-2 d-inline-block pb-1">Find Us</h5>
+                <div class="rounded-3 overflow-hidden shadow-sm" style="height: 150px;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3581.332345524675!2d81.246473175412!3d26.153351977110195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bb71000000001%3A0x6b8c06e8e8e8e8e8!2sFeroze%20Gandhi%20Polytechnic!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <hr class="border-secondary opacity-25">
+
+        <div class="row align-items-center small mt-3">
+            <div class="col-md-6 text-center text-md-start text-white-50">
+                © 2026 Feroze Gandhi Polytechnic. All Rights Reserved.
+                <br>
+                <a href="https://visitorbadge.io/status?path=fgprbl-portfolio-2026">
+<img src="https://api.visitorbadge.io/api/visitors?path=fgprbl-portfolio-2026&label=Total%20Visitors&labelColor=%231e3a8a&countColor=%23f59e0b&style=plastic&labelStyle=upper" />
+</a>
+
+            </div>
+            <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+                <span class="text-white-50">Developed by <a href="#" class="gold fw-bold">MADHAV</a></span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="/JS/script.js"></script>
+</body>
+
+</html>

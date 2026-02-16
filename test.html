@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Registration</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background: #f0f2f5; margin: 0; }
+        .container { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 100%; max-width: 400px; }
+        .form-box { display: none; }
+        .form-box.active { display: block; }
+        h2 { text-align: center; color: #333; }
+        input { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: #007bff; border: none; color: white; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background: #0056b3; }
+        .toggle-link { text-align: center; margin-top: 15px; font-size: 14px; }
+        .toggle-link a { color: #007bff; text-decoration: none; cursor: pointer; }
+        .error { color: #dc3545; font-size: 12px; margin-top: -8px; margin-bottom: 10px; display: none; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Login Form -->
+    <div id="login-form" class="form-box active">
+        <h2>Login</h2>
+        <form id="loginForm" novalidate>
+            <input type="email" id="loginEmail" placeholder="Email" required>
+            <div id="loginEmailError" class="error">Please enter a valid email.</div>
+            <input type="password" id="loginPass" placeholder="Password" required>
+            <div id="loginPassError" class="error">Password is required.</div>
+            <button type="submit">Login</button>
+        </form>
+        <div class="toggle-link">Don't have an account? <a onclick="toggleForm('register-form')">Register</a></div>
+    </div>
+
+    <!-- Registration Form -->
+    <div id="register-form" class="form-box">
+        <h2>Register</h2>
+        <form id="registerForm" novalidate>
+            <input type="text" id="regName" placeholder="Full Name" required>
+            <input type="email" id="regEmail" placeholder="Email" required>
+            <div id="regEmailError" class="error">Please enter a valid email.</div>
+            <input type="password" id="regPass" placeholder="Password (min 6 chars)" required>
+            <input type="password" id="regConfirmPass" placeholder="Confirm Password" required>
+            <div id="regPassError" class="error">Passwords must match and be at least 6 characters.</div>
+            <button type="submit">Create Account</button>
+        </form>
+        <div class="toggle-link">Already have an account? <a onclick="toggleForm('login-form')">Login</a></div>
+    </div>
+</div>
+
+<script>
+    function toggleForm(formId) {
+        document.querySelectorAll('.form-box').forEach(f => f.classList.remove('active'));
+        document.getElementById(formId).classList.add('active');
+    }
+
+    const validateEmail = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        let valid = true;
+        const email = document.getElementById('loginEmail');
+        const pass = document.getElementById('loginPass');
+
+        if (!validateEmail(email.value)) {
+            document.getElementById('loginEmailError').style.display = 'block';
+            valid = false;
+        } else {
+            document.getElementById('loginEmailError').style.display = 'none';
+        }
+
+        if (pass.value.length < 1) {
+            document.getElementById('loginPassError').style.display = 'block';
+            valid = false;
+        } else {
+            document.getElementById('loginPassError').style.display = 'none';
+        }
+
+        if (valid) alert('Login Successful');
+    });
+
+    document.getElementById('registerForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        let valid = true;
+        const email = document.getElementById('regEmail');
+        const pass = document.getElementById('regPass');
+        const confirm = document.getElementById('regConfirmPass');
+
+        if (!validateEmail(email.value)) {
+            document.getElementById('regEmailError').style.display = 'block';
+            valid = false;
+        } else {
+            document.getElementById('regEmailError').style.display = 'none';
+        }
+
+        if (pass.value.length < 6 || pass.value !== confirm.value) {
+            document.getElementById('regPassError').style.display = 'block';
+            valid = false;
+        } else {
+            document.getElementById('regPassError').style.display = 'none';
+        }
+
+        if (valid) alert('Registration Successful');
+    });
+</script>
+
+</body>
+</html>
